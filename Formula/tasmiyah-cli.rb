@@ -17,28 +17,28 @@
 class TasmiyahCli < Formula
   desc "A beautiful, fast terminal greeting that prints Bismillah and Islamic phrases"
   homepage "https://github.com/bhantsi/tasmiyah-cli"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/bhantsi/tasmiyah-cli/releases/download/v#{version}/tasmiyah-aarch64-apple-darwin.tar.gz"
-      sha256 "8ed8f21cde3e4d5c5cf5e724f7ecaa22a0300ad3a3a49cb44774fa57e8764477"
+      sha256 "99be41bdfa37ebd9cd174697cf4d3312e0018ad601479d04b82eb182b9782e16"
     end
     on_intel do
       url "https://github.com/bhantsi/tasmiyah-cli/releases/download/v#{version}/tasmiyah-x86_64-apple-darwin.tar.gz"
-      sha256 "d627c20ab367d1aeef2819ed2d7f6ff9961767996cf3ff5d43566ebc3d970e6f"
+      sha256 "35f2998e5d640da8ab255b70848df49d8e82062890f354a0f4c17b522ea67c67"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/bhantsi/tasmiyah-cli/releases/download/v#{version}/tasmiyah-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9c7bf5063714675bf6f61f7ee6b86f221f876a193b184fa5af9fa8bda0dc4301"
+      sha256 "d72f2e4aa5a7d857850343ddcb2d9f6d87fc902e34bf3c2d2aa427e17eb2b854"
     end
     on_intel do
       url "https://github.com/bhantsi/tasmiyah-cli/releases/download/v#{version}/tasmiyah-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5b0f89e9a0f10bdf2957027586a579d7ccc70320f389f5c6b840c2f097dccb26"
+      sha256 "433c17faadd5e190db91ebb41642d467104cf2736f22f36cc7b39a1a85e33d10"
     end
   end
 
